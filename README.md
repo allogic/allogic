@@ -1,6 +1,6 @@
 ## Ah, You’ve Found It. How… Unfortunate.
 
-I am a hardware PCB designer and C programmer, which means I spend my days
+I am a PCB designer and C programmer, which means I spend my days
 persuading electrons to behave and my nights arguing with compilers about whose
 fault it really is. I design intricate copper runes that occasionally turn into functioning
 circuits, and write C code that works - either by skill, luck, or mild intimidation.
